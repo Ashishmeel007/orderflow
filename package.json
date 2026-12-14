@@ -2,23 +2,26 @@
   "name": "orderflow",
   "version": "1.0.0",
   "description": "Production-style order service backend in Node.js and TypeScript, with auth, PostgreSQL transactions, Redis caching, BullMQ background jobs, Razorpay webhooks, live order tracking over SSE, S3 file uploads, search, tests, CI/CD and monitoring.",
-  "main": "index.js",
+  "type": "module",
+  "main": "dist/server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Ashishmeel007/orderflow.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": ["nodejs", "typescript", "backend", "postgresql", "redis"],
+  "author": "Ashish Meel",
+  "license": "MIT",
   "bugs": {
     "url": "https://github.com/Ashishmeel007/orderflow/issues"
   },
   "homepage": "https://github.com/Ashishmeel007/orderflow#readme",
   "devDependencies": {
-    "@types/node": "^26.6.12",
+    "@types/node": "^22.0.0",
     "tsx": "^4.23.16",
     "typescript": "^7.0.2"
   }
